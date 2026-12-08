@@ -1,0 +1,97 @@
+{
+  "version": "1.0",
+  "description": "Resums editorials de les guies pròpies d'Arrel de Secà; no són estudis originals ni dades de camp.",
+  "entries": [
+    {
+      "id": "o1",
+      "title": "Olivera: varietats",
+      "path": "olivera.html#varietats",
+      "keywords": "olivera olivar oliva empeltre arbequina farga morruda varietat empelt portaempelt",
+      "body": "Empeltre, Arbequina, Farga i Morruda són les varietats descrites a la guia de Terra Alta. La varietat no determina per si sola la poda: observa vigor, edat, collita i disponibilitat d'aigua. Els rebrots de sota l'empelt poden pertànyer al portaempelt."
+    },
+    {
+      "id": "o2",
+      "title": "Olivera: fusta productiva i manteniment",
+      "path": "olivera.html#poda",
+      "keywords": "olivera olivar olives poda podar branca branques fusta xuclador brot formacio manteniment",
+      "body": "Les olives es formen principalment en brots crescuts l'any anterior. Conserva branquetes sanes i il·luminades. Inspecciona la copa, identifica fusta morta o trencada, valora fregaments i ombres excessives. Un xuclador ben situat pot servir per renovar un braç. No buidis tota la copa."
+    },
+    {
+      "id": "o3",
+      "title": "Olivera: recuperació i calendari",
+      "path": "olivera.html#poda",
+      "keywords": "olivera olivar poda recuperar recuperacio abandonada vell antiga rejoveniment hivern gandesa febrer març gelada glaçada",
+      "body": "Renova braços esgotats gradualment, conservant superfície foliar i esperant que els rebrots útils recuperin espai. A Gandesa, desembre i gener són orientativament per a inspecció i preparació; valora la poda de manteniment a finals de febrer o març un cop passat el fred més sever, en temps sec i segons fenologia. No és una data fixa."
+    },
+    {
+      "id": "o4",
+      "title": "Olivera: errors, eines i tuberculosi",
+      "path": "olivera.html#errors",
+      "keywords": "olivera olivar eines tisores serra malaltia tuberculosi tumor poda error desinfectar",
+      "body": "Evita eliminar massa copa, escurçar totes les puntes productives o podar amb pluja. Utilitza eines adequades al diàmetre, guants, ulleres i calçat estable. Neteja i desinfecta eines entre arbres sospitosos. Davant tumoracions sospitoses, evita dispersar el material i consulta un tècnic."
+    },
+    {
+      "id": "a1",
+      "title": "Ametller: varietats i pol·linització",
+      "path": "ametller.html#varietats",
+      "keywords": "ametller ametlla ametllers varietat floracio pol·linitzacio autofertil llargueta marcona vairo constanti marinada tarraco",
+      "body": "Desmai Llargueta i Marcona són primerenques i necessiten pol·linització creuada. Vairo i Constantí són tardanes i autofèrtils; Marinada és molt tardana i autofèrtil; Tarraco és molt tardana i autoincompatible. Cal pol·len compatible amb floració coincident. La floració tardana no elimina les glaçades."
+    },
+    {
+      "id": "a2",
+      "title": "Ametller: poda i ramells de maig",
+      "path": "ametller.html#poda",
+      "keywords": "ametller ametllers ametlla poda podar branca ramells maig jove adult vell formacio recuperacio",
+      "body": "Conserva els ramells de maig sans: brots curts productius durant diverses temporades. En joves, forma braços ben distribuïts; en adults, prioritza aclarides selectives; en vells, comprova vitalitat i renova gradualment. Talla just fora del coll de la branca. Evita grans talls en arbres debilitats i poda en verd amb calor o sequera."
+    },
+    {
+      "id": "a3",
+      "title": "Ametller: calendari i glaçades",
+      "path": "ametller.html#calendari",
+      "keywords": "ametller ametllers hivern calendari mes poda gelada glaçada floracio gemmes quallat fred gandesa",
+      "body": "Valora poda selectiva en repòs i finestra seca, segons fred i gemmes. Les varietats primerenques poden florir abans de març: observa la fenologia. A primavera vigila floració, quallat i glaçades; a estiu evita intervencions severes amb estrès hídric; a tardor revisa vigor, collita i sanitat."
+    },
+    {
+      "id": "a4",
+      "title": "Ametller: sanitat i sòl",
+      "path": "ametller.html#sanitat",
+      "keywords": "ametller ametllers moniliosi xancre cribat malaltia flors seques coberta sol erosio",
+      "body": "Flors pansides i brots secs poden orientar la inspecció de moniliosi; la humitat durant floració pot afavorir infecció. Lesions d'escorça i perforacions de fulles tenen causes diverses. Evita poda amb pluja i desinfecta eines després de contacte sospitós. Gestiona la coberta per limitar competència hídrica a primavera."
+    },
+    {
+      "id": "v1",
+      "title": "Vinya: varietats",
+      "path": "vinya.html#varietats",
+      "keywords": "vinya cep ceps raim garnatxa carinyena samso macabeu morenillo varietat",
+      "body": "Garnatxa blanca, negra i peluda, Carinyena, Macabeu i Morenillo són descrites a la guia. Adapta càrrega de poda a vigor, fertilitat dels borrons i sistema de conducció. No identifiquis una varietat amb un únic tret."
+    },
+    {
+      "id": "v2",
+      "title": "Vinya: poda en vas, cordó i Guyot",
+      "path": "vinya.html#poda",
+      "keywords": "vinya cep ceps poda podar vas cordo guyot espatllera sarment esperó brocada borrons vara",
+      "body": "Els borrons dels sarments d'un any donen brots que poden portar raïms. El vas conserva braços oberts i esperons curts; el cordó conserva braços permanents a l'espatllera; el Guyot renova un sarment fructífer llarg i un esperó. La càrrega depèn de vigor, varietat i aigua. No tallis arran de fusta permanent ni facis grans ferides sense diagnosi."
+    },
+    {
+      "id": "v3",
+      "title": "Vinya: recuperar ceps abandonats",
+      "path": "vinya.html#recuperacio",
+      "keywords": "vinya cep ceps recuperar recuperacio abandonada vell replantar arrencar empelt registre",
+      "body": "Primer inventaria ceps viables, dubtosos i morts, empelts i símptomes. Espera la brotada si hi ha dubtes. Reconstrueix conducció gradualment amb brots ben situats i adapta la càrrega a la resposta. Revisa el Registre Vitivinícola i autoritzacions abans d'arrencar o replantar; consulta oficina comarcal. El pla de tres campanyes és orientatiu."
+    },
+    {
+      "id": "v4",
+      "title": "Vinya: sanitat i protecció del sòl",
+      "path": "vinya.html#sanitat",
+      "keywords": "vinya cep ceps esca eutipiosi mildiu oidi malalties fusta eines coberta erosio",
+      "body": "Les ferides de poda poden ser vies d'entrada de patògens de fusta, especialment amb pluja. Marca ceps sospitosos, treballa separadament i consulta un tècnic. Observa fulles i raïms; no diagnostiquis per un sol símptoma. Gestiona coberta segons pluja i competència hídrica, conserva marges i restes sanes."
+    },
+    {
+      "id": "s1",
+      "title": "Secà: cobertes vegetals i restes de poda",
+      "path": "ametller.html#sanitat",
+      "keywords": "agricultura regenerativa sol terra coberta vegetal erosio sega sequera aigua restes triturar mulch",
+      "body": "Protegeix el sòl de l'erosió amb coberta vegetal; gestiona-la segons disponibilitat d'aigua i competència a primavera. Aprofita restes sanes quan sigui adequat i no trituris indiscriminadament les infectades. La guia de vinya també recomana conservar marges i evitar llaurat innecessari."
+    }
+  ]
+}
