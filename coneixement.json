@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "description": "Resums editorials de les guies pròpies d'Arrel de Secà; no són estudis originals ni dades de camp.",
   "entries": [
     {
@@ -13,15 +13,15 @@
       "id": "o2",
       "title": "Olivera: fusta productiva i manteniment",
       "path": "olivera.html#poda",
-      "keywords": "olivera olivar olives poda podar branca branques fusta xuclador brot formacio manteniment",
-      "body": "Les olives es formen principalment en brots crescuts l'any anterior. Conserva branquetes sanes i il·luminades. Inspecciona la copa, identifica fusta morta o trencada, valora fregaments i ombres excessives. Un xuclador ben situat pot servir per renovar un braç. No buidis tota la copa."
+      "keywords": "olivera olivar olives poda podar branca branques fusta xuclador brot formacio manteniment conservar tall coll produccio",
+      "body": "Conserva tronc, braços principals sans, brots de la campanya anterior i fullatge funcional. Per a manteniment, retira només elements justificats: fusta morta o trencada confirmada, un dels elements que es freguen o un xuclador clarament competidor sense funció de renovació. No eliminis sistemàticament brots verticals, branques interiors ni puntes productives. Un rebrot ben situat pot ser el relleu d'un braç. En un tall petit ordinari, respecta el coll de la branca si és identificable. No deixis l'olivera sense copa."
     },
     {
       "id": "o3",
       "title": "Olivera: recuperació i calendari",
       "path": "olivera.html#poda",
-      "keywords": "olivera olivar poda recuperar recuperacio abandonada vell antiga rejoveniment hivern gandesa febrer març gelada glaçada",
-      "body": "Renova braços esgotats gradualment, conservant superfície foliar i esperant que els rebrots útils recuperin espai. A Gandesa, desembre i gener són orientativament per a inspecció i preparació; valora la poda de manteniment a finals de febrer o març un cop passat el fred més sever, en temps sec i segons fenologia. No és una data fixa."
+      "keywords": "olivera olivar poda recuperar recuperacio abandonada vell antiga rejoveniment hivern gandesa febrer març gelada glaçada campanya secà empeltre",
+      "body": "En una olivera abandonada, els anys sense poda no impliquen que calgui rejovenir-la severament. Primer inventaria estat sanitari, vigor, empelt, tronc i braços; prova una intervenció mínima en pocs arbres representatius, observa brotada i estrès hídric, i adapta la campanya següent. Si un braç esgotat necessita relleu, renova gradualment i conserva copa activa. A Gandesa, desembre-gener: inspecció i preparació; valora manteniment a finals de febrer-març si ha passat el fred més sever, en temps sec i segons fenologia. No fixis percentatges de copa ni un termini universal. Consulta un tècnic davant talls estructurals o malaltia."
     },
     {
       "id": "o4",
