@@ -1,6 +1,6 @@
 {
-  "version": "1.2",
-  "description": "Resums editorials de les guies pròpies d'Arrel de Secà; no són estudis originals ni dades de camp.",
+  "version": "1.3",
+  "description": "Resums editorials de les guies pròpies d'Arrels de Secà; no són estudis originals ni dades de camp.",
   "entries": [
     {
       "id": "o1",
@@ -92,6 +92,27 @@
       "path": "ametller.html#sanitat",
       "keywords": "agricultura regenerativa sol terra coberta vegetal erosio sega sequera aigua restes triturar mulch",
       "body": "Protegeix el sòl de l'erosió amb coberta vegetal; gestiona-la segons disponibilitat d'aigua i competència a primavera. Aprofita restes sanes quan sigui adequat i no trituris indiscriminadament les infectades. La guia de vinya també recomana conservar marges i evitar llaurat innecessari."
+    },
+    {
+      "id": "e1",
+      "title": "Eines: tisores manuals i serra",
+      "path": "eines.html#eines",
+      "keywords": "eines eina tisores podall bypass enclusa serra manual poda diàmetre gruix branca sarment",
+      "body": "Bypass d'una mà per a brots vius i sarments petits (sovint 15–25 mm segons model). Enclusa pot servir per a fusta seca petita, però pot aixafar teixit viu. Tisores de dues mans per a branques mitjanes (molts models 25–40 mm). Serra manual quan supera capacitat de tisores i la branca és baixa, lleugera i controlable. El selector usa orientativament fins a 20 mm, 21–35 mm i 36–60 mm; no són límits universals. No forcis l'eina. Comprova manual i necessitat real del tall."
+    },
+    {
+      "id": "e2",
+      "title": "Eines: tècnica de tall i seguretat",
+      "path": "eines.html#seguretat",
+      "keywords": "eines tall coll branca seguretat motoserra telescopica bateria elèctriques proteccio alçada risc serra",
+      "body": "En una eliminació ordinària d'una branca petita d'arbre, respecta el coll si és identificable: tall just per fora, sense ferir el braç. En vinya, deixa marge sobre l'últim borró i evita talls arran de fusta permanent. No tallis branques pesades, sota tensió o prop de cables sense valoració professional. Eines telescòpiques: no situar-se sota la branca. Tisores elèctriques: allunyar l'altra mà i desconnectar abans d'ajustar o netejar. Motoserra només amb formació i EPI adequats, mai des d'una escala ni per sobre de l'espatlla; delegar feines altes o perilloses."
+    },
+    {
+      "id": "e3",
+      "title": "Eines: neteja i desinfecció",
+      "path": "eines.html#manteniment",
+      "keywords": "eines tisores serra higiene neteja desinfeccio desinfectar esmolat manteniment saba malaltia tuberculosi",
+      "body": "Retira residus i saba abans de desinfectar. Tria producte compatible amb eina i patogen, segueix etiqueta i temps de contacte; no barregis productes. Separa arbres sospitosos, desinfecta abans de passar a un altre i consulta pauta específica. Revisa fulla, cargols i proteccions; desconnecta equips motoritzats abans de manteniment. Esmola segons fabricant, asseca i lubrica segons manual. No podis amb pluja quan hi ha risc de disseminació."
     }
   ]
 }
