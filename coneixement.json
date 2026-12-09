@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "description": "Resums editorials de les guies pròpies d'Arrels de Secà; no són estudis originals ni dades de camp.",
   "entries": [
     {
@@ -113,6 +113,41 @@
       "path": "eines.html#manteniment",
       "keywords": "eines tisores serra higiene neteja desinfeccio desinfectar esmolat manteniment saba malaltia tuberculosi",
       "body": "Retira residus i saba abans de desinfectar. Tria producte compatible amb eina i patogen, segueix etiqueta i temps de contacte; no barregis productes. Separa arbres sospitosos, desinfecta abans de passar a un altre i consulta pauta específica. Revisa fulla, cargols i proteccions; desconnecta equips motoritzats abans de manteniment. Esmola segons fabricant, asseca i lubrica segons manual. No podis amb pluja quan hi ha risc de disseminació."
+    },
+    {
+      "id": "s2",
+      "title": "Sòl: textura i estructura",
+      "path": "sol.html#textura",
+      "keywords": "sol sòl terra textura sorra sorrenc llim argila argilos franc pedres estructura tacte cinta",
+      "body": "Textura: proporció de sorra, llim i argila de la fracció menor de 2 mm. Registra pedres a part. Humiteja mostra sense xopar-la, frega-la i prova de fer bola i cinta; tacte granulós indica sorra, sedós llim, plàstic i enganxós argila. Només estimació, no percentatges exactes. Estructura és agrupació de partícules i porus, no textura. Un sòl argilós ben estructurat pot infiltrar millor que un compactat de mateixa textura. No afegeixis sorra ni calç per defecte."
+    },
+    {
+      "id": "s3",
+      "title": "Sòl: prova d'infiltració",
+      "path": "sol.html#infiltracio",
+      "keywords": "sol sòl infiltracio aigua pluja anell prova cronometre volum taxa escorrentia infiltració",
+      "body": "Prova comparativa: tres punts similars per zona; anell de diàmetre interior conegut, introduït uns centímetres sense alterar sòl. Aplica suaument làmina de 25 mm, cronometra fins que desaparegui i repeteix mateixa dosi, anotant separadament temps. Registra humitat, pluja, cobertura, esquerdes i fuites (invaliden prova). Volum ml=pi*(diàmetre cm/2)^2*làmina mm/10; amb 15 cm i 25 mm són uns 442 ml. Taxa aparent mm/h=làmina mm*60/minuts. Compara mateixa metodologia i repetició, no equival a conductivitat hidràulica ni predicció de tempesta. No inventis llindars universals."
+    },
+    {
+      "id": "s4",
+      "title": "Sòl: compactació, agregats i vida",
+      "path": "sol.html#estructura",
+      "keywords": "sol sòl compactacio compactació agregats cucs vida biologia erosio crosta arrels porus reguerons",
+      "body": "Compara zones de trànsit i poc trepitjades amb textura i humitat semblants. Observa capes dures, arrels desviades, crostes, grumolls i porus. Resistència a una vareta roma pot ser també sequedat o pedres; no subsolis només per una prova. Prova comparativa de grumolls secs semblants en aigua mostra desagregació, no classe normalitzada. Observa cucs, galeries i arrels en mostres equivalents i retorna organismes. Absència de cucs a estiu sec no implica sòl mort. Registra reguerons, sediments, arrels exposades i cobertura."
+    },
+    {
+      "id": "s5",
+      "title": "Sòl: mostreig i anàlisi",
+      "path": "sol.html#analisi",
+      "keywords": "sol sòl analisi analítica laboratori ph carbonats calcari calç nutrients compost adob salinitat conductivitat materia organica mostreig",
+      "body": "Divideix finca en zones homogènies per pendent, sòl, cultiu i gestió. Segueix instruccions laboratori per profunditat, submostres i conservació; no barregis zones o profunditats. Analitza textura, pH, carbonats/calç activa, matèria orgànica o carboni orgànic, conductivitat i nutrients disponibles segons cultiu. pH no determina sol necessitat de calç. Color fosc no quantifica carboni; compara mateix mètode/profunditat. No prescriguis dosis d'adob, compost o esmenes sense dades i criteri tècnic."
+    },
+    {
+      "id": "s6",
+      "title": "Sòl: primers passos regeneratius en secà",
+      "path": "sol.html#gestio",
+      "keywords": "sol sòl regenerativa regeneracio coberta vegetal compost materia organica aigua secà seca erosio sega llaurar restes",
+      "body": "Conserva marges, protegeix terra nua i limita trànsit sobre sòl humit. Coberta viva pot protegir erosió i afavorir infiltració però també competeix per aigua en secà; sega o termina segons pluja, humitat i vigor, no calendari universal. Valora restes sanes i compost madur segons anàlisi, salinitat, nutrients i risc sanitari/incendi. Compara franja de prova amb referència de condicions similars durant campanyes; registra cobertura, infiltració, pluja, vigor i collita. Resultats en secà varien segons campanya i maneig."
     }
   ]
 }
