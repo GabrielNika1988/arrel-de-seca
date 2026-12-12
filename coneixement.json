@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "description": "Resums editorials de les guies pròpies d'Arrels de Secà; no són estudis originals ni dades de camp.",
   "entries": [
     {
@@ -225,6 +225,48 @@
       "path": "sanitat.html#prevencio",
       "keywords": "plaga malaltia tractament fitosanitari sofre coure ecològic mapa registre avisos prevenció inspeccio fauna auxiliar",
       "body": "Fotografia arbre sencer, branca, anvers i revers de fulla, fruit amb escala; registra distribució, meteorologia i historial. Prioritza observació, material sa, higiene, gestió de copa i fauna auxiliar. No tot dany és infecció ni producte natural és innocu. Consulta avisos oficials de Catalunya i registre MAPA (https://servicio.mapa.gob.es/regfiweb) per autorització exacta cultiu i ús; segueix etiqueta, qualificació, EPI, termini i protecció pol·linitzadors. En ecològic verifica admissibilitat. No donis dosis ni calendaris de tractament genèrics."
+    },
+    {
+      "id": "n1",
+      "title": "Nutrició: macronutrients i micronutrients",
+      "path": "nutricio.html#nutrients",
+      "keywords": "nutricio nutrients nitrogen fosfor fòsfor potassi calci magnesi sofre ferro bor zinc manganes clorosi carencia grogor",
+      "body": "N: proteïnes/clorofil·la, grogor general sovint fulles velles; P: metabolisme energètic, possible creixement lent o tons violacis; K: regulació hídrica, possible necrosi marginal en fulles velles; Mg: clorofil·la, clorosi internervial de fulles velles; Fe: clorosi internervial de fulles joves; Ca: teixits nous; S: proteïnes, possible grogor jove; B: creixement i reproducció, marge estret entre carència i toxicitat; Zn: fulles petites i entrenusos curts. Patrons no diagnòstics; sequera, arrels, salinitat i malalties poden imitar carències. No aplicar micronutrients sense confirmació."
+    },
+    {
+      "id": "n2",
+      "title": "Nutrició: diagnosi i analítiques",
+      "path": "nutricio.html#analitiques",
+      "keywords": "analitica analisi foliar fulla peciol mostra clorosi groga carencia pH calcari ferro arrels sòl",
+      "body": "Localitza símptoma en fulles joves/velles, nervis/marges, distribució i fenologia. Comprova aigua, compactació, arrels, pH, carbonats, salinitat i sanitat. Anàlisi de sòl indica disponibilitat segons mètode; anàlisi foliar indica estat del teixit mostrejat. Segueix protocol de fase, òrgan, edat i laboratori. No comparis llindars de cultiu, fase, unitat o mètode diferents. Clorosi fèrrica en calcari pot ser absorció limitada, no falta de ferro total. Confirma diagnosi abans d'adobar."
+    },
+    {
+      "id": "n3",
+      "title": "Nutrició: compost, fems i altres adobs",
+      "path": "nutricio.html#adobs",
+      "keywords": "adob adobs compost fems organomineral mineral organics orgànics fertilitzacio foliar esmena calç guix cendres restes",
+      "body": "Compost madur: composició, humitat, salinitat, origen, maduresa i qualitat; no tot N total disponible primera campanya. Fems variables, poden aportar excés de N, P i sals; evita frescos per defecte, normativa i sanitat. Restes sanes i cobertes retornen nutrients; fusta lenta i no adob immediat. Lleguminoses fixen N condicionat a rizobis i ambient. Minerals, orgànics, organominerals segons necessitat i etiqueta; foliar només correccions concretes; no calç, guix ni cendres sense diagnosi. Ajustar moment a humitat i demanda."
+    },
+    {
+      "id": "n4",
+      "title": "Nutrició: interpretar NPK i calcular aportació",
+      "path": "nutricio.html#etiqueta",
+      "keywords": "npk sac etiqueta percentatge calcular quantitat kg hectarea unitats fertilitzants nitrogen fosfor potassi p2o5 k2o",
+      "body": "Etiqueta habitual N-P2O5-K2O: 8-4-12 és 8% N, 4% P2O5 i 12% K2O, no P i K elementals. Sac 25 kg aporta 2 kg N, 1 kg P2O5 i 3 kg K2O. Nutrient kg=producte kg*percentatge/100. Producte kg=nutrient kg/(percentatge/100). P=P2O5*0,436; K=K2O*0,830 aproximadament. Exemple aritmètic, no dosi: pla hipotètic 20 kg N/ha en 0,4 ha=8 kg N; producte 8% N=100 kg, revisar també P i K aportats. No prescriure quantitat sense pla tècnic."
+    },
+    {
+      "id": "n5",
+      "title": "Nutrició: olivera, ametller i vinya de secà",
+      "path": "nutricio.html#cultius",
+      "keywords": "olivera ametller vinya adob fertilitzacio nutricio secà juliol fulla foliar quallat collita nitrogen potassi",
+      "body": "Olivera: valorar N i K, vigor, alternança, collita i aigua; fitxa PAE proposa mostreig foliar en segona quinzena juliol sobre fulles de l'any ben formades, confirmar protocol. Ametller: ajustar a collita esperada i revisar després de glaçada; N, K i Fe/Zn segons anàlisi, B només diagnosi. Vinya: equilibri vigor/maduració, vigilar K i Mg i clorosi; fulla o pecíol segons protocol. En cultius abandonats prioritzar recuperació i arrels; no forçar brotada amb N. Secà: absorció limitada sense humitat; no fertilitzar per resoldre sequera ni abans de pluja torrencial."
+    },
+    {
+      "id": "n6",
+      "title": "Nutrició: pla de fertilització i normativa",
+      "path": "nutricio.html#pla",
+      "keywords": "pla fertilitzacio balanç normativa decret 153 2019 nitrats zona vulnerable qie assessorament ecològic registre adob",
+      "body": "Delimita zones i superfície fertilitzable, collita i vigor; analítica i diagnosi. Amb assessorament, estima necessitats i descompta aportacions disponibles de sòl i adobs anteriors/orgànics, evita doble còmput. Selecciona producte segons balanç de tots nutrients i normativa; límit legal no és dosi objectiu. Ajusta moment i repartiment a humitat, fase i etiqueta; registra i revisa si canvia collita/sequera. Catalunya Decret 153/2019 i modificacions, normativa estatal i local: consulta fonts vigents, zones vulnerables, distàncies, registres i assessorament. Eina oficial QIE. Regeneratiu no equival a certificat ecològic."
     }
   ]
 }
