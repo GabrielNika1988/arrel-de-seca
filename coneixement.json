@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "description": "Resums editorials de les guies pròpies d'Arrels de Secà; no són estudis originals ni dades de camp.",
   "entries": [
     {
@@ -148,6 +148,48 @@
       "path": "sol.html#gestio",
       "keywords": "sol sòl regenerativa regeneracio coberta vegetal compost materia organica aigua secà seca erosio sega llaurar restes",
       "body": "Conserva marges, protegeix terra nua i limita trànsit sobre sòl humit. Coberta viva pot protegir erosió i afavorir infiltració però també competeix per aigua en secà; sega o termina segons pluja, humitat i vigor, no calendari universal. Valora restes sanes i compost madur segons anàlisi, salinitat, nutrients i risc sanitari/incendi. Compara franja de prova amb referència de condicions similars durant campanyes; registra cobertura, infiltració, pluja, vigor i collita. Resultats en secà varien segons campanya i maneig."
+    },
+    {
+      "id": "c1",
+      "title": "Cobertes: espontània, sembrada i competència hídrica",
+      "path": "cobertes.html#principis",
+      "keywords": "coberta cobertes vegetal espontania sembrada permanent franges secà regenerativa erosio aigua competència",
+      "body": "Coberta viva protegeix d'erosió però transpira; residu mort pot protegir terra i reduir evaporació directa. Comença observant espontànies i identificant espècies problemàtiques. En secà limitant, estudia franges estretes o alternes i coberta temporal tardor-hivern. No mantinguis cobertura viva permanent per defecte ni sembrar tota finca. Controla abans de competència intensa segons pluja, humitat, vigor i fenologia. No esperis floració per corró si falta aigua."
+    },
+    {
+      "id": "c2",
+      "title": "Cobertes: espècies candidates",
+      "path": "cobertes.html#especies",
+      "keywords": "ordi civada triticale sègol segol veça veca vellosa trèvol subterrani mostassa facèlia phacelia avena vicia cereal lleguminosa gramínia brassicacia llavors",
+      "body": "Candidats a estudiar en secà: ordi, civada, triticale i sègol (gramínies, arrels fibroses i residu persistent); veça comuna i vellosa, trèvol subterrani (lleguminoses, fixació N condicionada a rizobis i ambient); mostassa blanca i facèlia (diversificació, floració; no fixen N). No són barreja obligatòria. Sembra de tardor segons pluja, fred i varietat adaptada. Veça pot enfilar-se als arbres; trèvol subterrani necessita produir llavor per ressembrar-se, incompatible de vegades amb control precoç; cereals poden rebrotar i consumir aigua; no esperis floració de mostassa o facèlia si hi ha estrès. Assaigs de Raimat amb cobertes i corró mostren resposta variable per espècie i any."
+    },
+    {
+      "id": "c3",
+      "title": "Cobertes: sembra i quantitat de llavor",
+      "path": "cobertes.html#sembra",
+      "keywords": "sembra sembrar llavor llavors dosi kg hectarea superficie metres franja barreja tardor",
+      "body": "Prova una franja petita amb referència similar. Defineix objectiu i mètode de control abans de comprar llavor. Espera humitat útil de tardor i sòl transitable sense compactar. Dosi i profunditat segons espècie, varietat, lot i tècnic local. Quantitat kg=dosi recomanada kg/ha*superfície efectiva m2/10000. Exemple aritmètic, no recomanació: 60 kg/ha en 200 m2=1,2 kg. En barreges ajusta components, no sumis dues dosis completes. Comprova naixença i clapes."
+    },
+    {
+      "id": "c4",
+      "title": "Cobertes: sega, corró laminador i mantell",
+      "path": "cobertes.html#maneig",
+      "keywords": "sega segar desbrossar corró corro laminador roller crimper xafar aixafar mulch mantell encoixinat floracio rebrot terminacio",
+      "body": "Sega deixa restes sanes a superfície però pot haver-hi rebrot i consum d'aigua; revisa i repeteix control si cal. Corró laminador ajau i lesiona tiges; eficàcia depèn d'espècie, equip i estadi. Sovint floració en plantes de fulla ampla i floració a gra lletós-pastós en cereals. Massa aviat pot continuar viva. En secà mana aigua: controla abans si dèficit, no esperis estadi de corró. Adob verd incorporat altera sòl, diferent de residu superficial; decideix per erosió, sanitat i objectiu."
+    },
+    {
+      "id": "c5",
+      "title": "Cobertes: aplicació a olivera, ametller i vinya",
+      "path": "cobertes.html#cultius",
+      "keywords": "olivera olivar ametller vinya cep coberta cobertes cami marges reguerons aigua secà",
+      "body": "Olivera: observa reserva hídrica abans de brotada/floració/quallat, prova franges i redueix competència si feble. Ametller: vigila des d'hivern avançat, floració primerenca pot coincidir amb coberta activa. Vinya: protegeix entre files durant repòs, revisa competència abans de brotada, prioritat vigor en ceps abandonats. En camins, vegetació baixa compatible amb pas i drenatge; no confiar només en arrels per resoldre escorrentia concentrada."
+    },
+    {
+      "id": "c6",
+      "title": "Regeneració: restes de poda, compost i transició",
+      "path": "cobertes.html#restes",
+      "keywords": "restes poda compost fems bestiar pastura regenerativa transicio triturar carboni nutrients",
+      "body": "Separa restes sospitoses abans de triturar; material sa a superfície si sanitat, normativa i incendi ho permeten, no amuntegar contra tronc. Fusta no és adob immediat. Compost madur de qualitat coneguda, dosi segons anàlisi i nutrients; no fems frescos per defecte. Pastura puntual requereix ramader, aptitud de plantes, càrrega, durada, tancats, aigua, benestar, protecció arbres i normativa; no introduir animals en barreja desconeguda. Transició progressiva: prova franges, registra pluja, cobertura, infiltració, vigor, collita i costos, amplia només si resposta favorable."
     }
   ]
 }
