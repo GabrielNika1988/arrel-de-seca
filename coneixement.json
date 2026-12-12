@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "description": "Resums editorials de les guies pròpies d'Arrels de Secà; no són estudis originals ni dades de camp.",
   "entries": [
     {
@@ -190,6 +190,41 @@
       "path": "cobertes.html#restes",
       "keywords": "restes poda compost fems bestiar pastura regenerativa transicio triturar carboni nutrients",
       "body": "Separa restes sospitoses abans de triturar; material sa a superfície si sanitat, normativa i incendi ho permeten, no amuntegar contra tronc. Fusta no és adob immediat. Compost madur de qualitat coneguda, dosi segons anàlisi i nutrients; no fems frescos per defecte. Pastura puntual requereix ramader, aptitud de plantes, càrrega, durada, tancats, aigua, benestar, protecció arbres i normativa; no introduir animals en barreja desconeguda. Transició progressiva: prova franges, registra pluja, cobertura, infiltració, vigor, collita i costos, amplia només si resposta favorable."
+    },
+    {
+      "id": "p1",
+      "title": "Sanitat: mosca, ull de gall, tuberculosi i caparreta de l’olivera",
+      "path": "sanitat.html#olivera",
+      "keywords": "olivera olives mosca bactrocera ull gall repilo repiló tuberculosi bonys caparreta negreta melassa taques larva",
+      "body": "Mosca de l'olivera: picades i galeries a polpa; una marca no confirma larva viva, seguiment de fruits i trampes. Ull de gall: taques circulars fosques, possible halo groc i defoliació, risc en humitat. Tuberculosi: bonys rugosos sovint en ferides; no tallar per comprovar; evitar poda humida i separar material sospitós. Caparreta negra: insectes adherits, melassa i negreta superficial; identifica causa i observa fauna auxiliar. No diagnostiquis per símptoma únic ni prescriguis productes sense autorització i tècnic."
+    },
+    {
+      "id": "p2",
+      "title": "Sanitat: moniliosi, taca ocre, cribrat i vespeta de l’ametller",
+      "path": "sanitat.html#ametller",
+      "keywords": "ametller ametlla monilia moniliosi flor seca taca ocre cribrat forats xanthomonas bacteriana vespeta eurytoma momificada glaçada",
+      "body": "Moniliosi: flors marrons adherides, brots pansits i xancres, risc en floració humida; glaçada i bacteris poden semblar-s'hi. Taca ocre: taques grogues/ataronjades a marró vermellós; infecció afavorida per primavera humida. Cribrat i taca bacteriana poden fer forats i lesions; diferenciar requereix diagnosi. Vespeta: fruits petits buits ennegrits retinguts, forats d'emergència a primavera; momificació també pot ser fúngica. Consulta seguiment local i maneig de fruits; no traslladis material sospitós."
+    },
+    {
+      "id": "p3",
+      "title": "Sanitat: míldiu, oïdi, botritis i corc del raïm",
+      "path": "sanitat.html#vinya",
+      "keywords": "vinya cep raim raïm mildiu míldiu oidi oïdi malura botritis botrytis corc lobesia podridura farina taques fulles",
+      "body": "Míldiu: taques olioses a l'anvers i possible borrissol blanc al revers en humitat. Oïdi: recobriment farinós blanc/gris en fulla o raïm, pot clivellar grans; no necessita pluja directa. Botritis: grans tous marrons i possible floridura gris, ferides i humitat afavoreixen. Corc del raïm: erugues, fils sedosos i grans perforats; trampes indiquen vol, no necessàriament dany. Observa dues cares de fulles i raïms, consulta avisos locals, evita exposició sobtada del raïm a calor. No prescriguis tractaments automàtics."
+    },
+    {
+      "id": "p4",
+      "title": "Sanitat: malalties de fusta i sospites de quarantena",
+      "path": "sanitat.html#alertes",
+      "keywords": "fusta eutypa eutipiosi braç sec xylella fastidiosa flavescencia daurada quarantena sospita sanitat vegetal",
+      "body": "Malalties de fusta: brots curts, esperons morts i assecament parcial; símptomes compartits per patògens i estrès. Marca ceps, evita ferides grans i consulta abans de renovar. Xylella: assecament/cremades foliars poden confondre's amb sequera. Flavescència: fulles enrotllades grogues o vermelles, mala lignificació i pansiment de raïm; necessita confirmació oficial. Davant sospita de quarantena comunica a Sanitat Vegetal i no traslladis plantes, branques ni mostres pel teu compte."
+    },
+    {
+      "id": "p5",
+      "title": "Sanitat: inspecció i gestió integrada",
+      "path": "sanitat.html#prevencio",
+      "keywords": "plaga malaltia tractament fitosanitari sofre coure ecològic mapa registre avisos prevenció inspeccio fauna auxiliar",
+      "body": "Fotografia arbre sencer, branca, anvers i revers de fulla, fruit amb escala; registra distribució, meteorologia i historial. Prioritza observació, material sa, higiene, gestió de copa i fauna auxiliar. No tot dany és infecció ni producte natural és innocu. Consulta avisos oficials de Catalunya i registre MAPA (https://servicio.mapa.gob.es/regfiweb) per autorització exacta cultiu i ús; segueix etiqueta, qualificació, EPI, termini i protecció pol·linitzadors. En ecològic verifica admissibilitat. No donis dosis ni calendaris de tractament genèrics."
     }
   ]
 }
