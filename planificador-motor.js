@@ -14,7 +14,7 @@ function plan({date,minutes,crops,focus,weather},cal){
  if(focus==='sol')soil();
  for(const c of crops){
  const [phase,work,health,caution]=cal.calendarDetail[c][m];
- add(c,names[c]+' · '+(focus==='sanitat'?'inspecció sanitària':'visita de temporada'),'Fase probable: '+phase+'. '+(focus==='sanitat'?health:cal.data[c][m]+' '+work+' '+health)+' Precaució: '+caution,c+'.html',focus==='recuperacio'||focus==='sanitat'?3:2);
+ add(c,names[c]+' · '+(focus==='sanitat'?'inspecció sanitària':'visita de temporada'),'Fase probable: '+phase+'. '+(focus==='sanitat'?health:cal.data[c][m]+' '+work+' '+health)+(focus==='recuperacio'?' En recuperació, escull una petita zona de prova, observa vigor i relleus i ajorna decisions irreversibles si la vitalitat és dubtosa.':'')+' Precaució: '+caution,c+'.html',focus==='recuperacio'||focus==='sanitat'?3:2);
  }
  if(focus!=='sol')soil();
  add('log','Tancament i anotacions','Anota què has observat, què has fet i què queda pendent. No cal un inventari individual d’arbres.','finca.html',1);
