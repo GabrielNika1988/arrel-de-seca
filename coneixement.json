@@ -1,5 +1,5 @@
 {
-  "version": "1.7",
+  "version": "1.8",
   "description": "Resums editorials de les guies pròpies d'Arrels de Secà; no són estudis originals ni dades de camp.",
   "entries": [
     {
@@ -267,6 +267,48 @@
       "path": "nutricio.html#pla",
       "keywords": "pla fertilitzacio balanç normativa decret 153 2019 nitrats zona vulnerable qie assessorament ecològic registre adob",
       "body": "Delimita zones i superfície fertilitzable, collita i vigor; analítica i diagnosi. Amb assessorament, estima necessitats i descompta aportacions disponibles de sòl i adobs anteriors/orgànics, evita doble còmput. Selecciona producte segons balanç de tots nutrients i normativa; límit legal no és dosi objectiu. Ajusta moment i repartiment a humitat, fase i etiqueta; registra i revisa si canvia collita/sequera. Catalunya Decret 153/2019 i modificacions, normativa estatal i local: consulta fonts vigents, zones vulnerables, distàncies, registres i assessorament. Eina oficial QIE. Regeneratiu no equival a certificat ecològic."
+    },
+    {
+      "id": "h1",
+      "title": "Aigua: infiltració, escorrentia i reserva del sòl",
+      "path": "aigua.html#cicle",
+      "keywords": "aigua pluja infiltracio escorrentia reserva evaporacio evapotranspiracio capacitat camp et0 sequera litres",
+      "body": "Un mm de pluja equival a 1 L per m² horitzontal, no a aigua disponible per les arrels. Infiltració és entrada al sòl; escorrentia és aigua superficial que pot erosionar. La reserva depèn de textura, estructura, pedregositat i profunditat efectiva. La capacitat de camp és humitat després del drenatge gravitatori; no tota és disponible. Evapotranspiració suma evaporació i transpiració; ET0 no és una dosi directa de reg. Una pluja intensa pot superar la infiltració. Font de principis: FAO, Water and soil requirements."
+    },
+    {
+      "id": "h2",
+      "title": "Aigua: diagnosi i observacions després de la pluja",
+      "path": "aigua.html#observacio",
+      "keywords": "humitat pluja pluviometre sensor sequera tolls crosta reguerons terra arrels diagnosi",
+      "body": "Quan l'accés sigui segur, observa tolls, crostes, reguerons i sediment després de pluja. Compara zones semblants amb coberta i sense; humitat superficial no equival a reserva en profunditat. Comprova humitat a diverses profunditats sense fer mal a arrels ni serveis; sensors segons sòl i profunditat radicular. Registra pluja local, data, cultiu i competència vegetal. Pansiment i defoliació també poden tenir causes sanitàries, radiculars o nutricionals."
+    },
+    {
+      "id": "h3",
+      "title": "Aigua: conservar humitat i evitar competència de cobertes",
+      "path": "aigua.html#conservacio",
+      "keywords": "coberta mantell encoixinat mulch sequera aigua humitat sega competència competencia evaporacio compactacio",
+      "body": "Coberta viva protegeix superfície i pot millorar infiltració, però transpira: controlar abans que competeixi excessivament, sobretot primavera seca. Mantell de restes sanes pot reduir evaporació i impacte de gotes; evitar acumular contra troncs i considerar incendi. Evitar passades innecessàries i trànsit sobre sòl humit. No subsolar per rutina. Provar petites franges i comparar humitat, vigor i collita durant diverses campanyes. IRTA MANSO investiga el maneig del sòl i aigua en vinya de secà; no hi ha una recepta universal."
+    },
+    {
+      "id": "h4",
+      "title": "Aigua: erosió, camins i marges",
+      "path": "aigua.html#escorrentia",
+      "keywords": "erosio cami camins marge marges drenatge rasa terrassa pendent reguerons escorrentia pedra seca inundacio",
+      "body": "Observa recorregut d'aigua després de pluja des d'un lloc segur. Prioritza conservar cobertura compatible amb ús del camí, protegir marges i mantenir sortides existents. No concentrar cabals cap a talús inestable, finca veïna, edifici o curs d'aigua. Rases, basses i terrasses requereixen valorar pendent, cabal, sòl, sobreeiximent, estabilitat i permisos; no són solució universal. No modificar murs ni drenatges de tercers sense valoració. Font: FAO, Erosion control structures."
+    },
+    {
+      "id": "h5",
+      "title": "Aigua: calcular captació de pluja de teulada",
+      "path": "aigua.html#captacio",
+      "keywords": "captacio captació recollida pluja teulada sostre cisterna diposit litres mm canalons sobreeiximent",
+      "body": "Volum incident L = superfície horitzontal projectada m² × pluja mm. Captat estimat L = incident × coeficient de recollida (0–1). Emmagatzemat = mínim de captat i capacitat lliure; sobreeiximent = màxim(0, captat - capacitat lliure). Exemple: 30 m², 20 mm, 80% = 480 L captats; amb 400 L lliures, 80 L potencials de sobreeiximent. Coeficient hipotètic, no rendiment garantit. Aigua no automàticament potable. Protegir dipòsit de caigudes, mosquits i contaminació; revisar normativa. No és càlcul de reg."
+    },
+    {
+      "id": "h6",
+      "title": "Aigua: resposta a la sequera en olivera, ametller i vinya",
+      "path": "aigua.html#pla",
+      "keywords": "sequera estres hídric hidric olivera ametller vinya reg suport supervivencia brots fruit desfullat calor",
+      "body": "Olivera: observar vigor, càrrega, mida i arrugament del fruit; evitar grans talls en estrès sever. Ametller: seguir quallat, ompliment i defoliació; revisar objectiu si es perd collita. Vinya: seguir sarments, fulles i maduració; evitar exposició brusca del raïm al sol. En tots tres, mantenir viabilitat, limitar competència de cobertes i evitar fertilització injustificada. Si reg de suport és possible i legal, assessorament segons sòl, fase, aigua disponible i qualitat; no prescriure litres universals. Consultar recerca IRTA GESTSEQUERA i MANSO. Una pluja no demostra recuperació completa."
     }
   ]
 }
