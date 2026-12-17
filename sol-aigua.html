@@ -1,0 +1,165 @@
+<!doctype html><html lang="ca"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Sòl i aigua · Arrels de Secà</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f3eb;color:#243d31;font:17px/1.55 system-ui,sans-serif}header{background:#233e32;color:white;padding:16px max(5%,20px);display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}header a{color:white}header a:first-child{font:bold 24px Georgia;text-decoration:none}main{max-width:1080px;padding:24px 18px 56px;margin:auto}h1,h2,h3{font-family:Georgia,serif;line-height:1.13;margin:12px 0}h1{font-size:clamp(38px,6vw,66px)}h2{font-size:32px}h3{font-size:23px}p{margin:10px 0}a{color:#31593e;text-underline-offset:3px}nav,.bar{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}button,nav a,.bar a,select,textarea,input[type=text]{font:inherit;color:inherit;background:#fffefa;padding:11px 15px;border:1px solid #aeb9a6;border-radius:10px;max-width:100%}button,nav a,.bar a,summary{cursor:pointer;font-weight:600;text-decoration:none}nav a{flex:auto;text-align:center}button:hover,nav a:hover,.bar a:hover{border-color:#284931}button[aria-pressed=true],[aria-current=page],.solid{background:#314e39;color:white}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #bf632d;outline-offset:3px}.tag{color:#844120;letter-spacing:.13em;font-weight:750;font-size:13px;text-transform:uppercase}.hero,.sheet,figure{padding:clamp(16px,3vw,30px);border-radius:18px;background:#fffdf7;border:1px solid #dedecf;margin:14px 0;overflow-wrap:anywhere;min-width:0}.hero{background:#e5ead9}.hero p{max-width:69ch}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.pair figure{margin:0}.cue,.alert{padding:14px 18px;border-left:4px solid #627d48;background:#edf1e4;margin:16px 0}.alert{background:#fae9d8;border-color:#a45326}.quiet,figcaption,figure .muted,small{font-size:15px;color:#526154}summary{padding:12px 0}select,textarea,input[type=text]{display:block;width:100%;margin:7px 0 15px}label{display:block;font-weight:600;margin:12px 0}input[type=checkbox]{width:22px;height:22px;vertical-align:middle;accent-color:#345339}figure img{height:245px!important;object-fit:contain!important}figure a{overflow-wrap:anywhere}.answers button{display:block;text-align:left;width:100%;margin:9px 0}.paper{display:none;white-space:pre-wrap}footer{margin-top:24px}progress{width:100%;accent-color:#344b35} [hidden]{display:none!important}@media(max-width:680px){.pair{grid-template-columns:1fr}main{padding:10px 12px 30px}nav a{flex:1 1 43%;padding:11px 6px;font-size:15px}.bar a{flex:auto;text-align:center}h2{font-size:27px}select{font-size:16px;padding:11px 6px}}@media print{body{background:white;color:black;font-size:12pt}header,nav,.bar,.screen,button,textarea,input[type=text],footer,.hero{display:none!important}.paper{display:block}.sheet{padding:6px;border:none}figure,.cue,.alert{break-inside:avoid}main{padding:0}}
+html{scroll-padding-top:12px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:10px}.stat{padding:16px;border-radius:12px;background:#e6ecdc}.stat strong{display:block;font: bold 32px Georgia}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #dfe3d6;padding:10px 7px}th:first-child,td:first-child{text-align:left}th{font-size:14px}td{white-space:nowrap}tr.today{background:#e8eddf}input[type=number],input[type=date]{min-width:0;width:100%;border:1px solid #aeb9a6;background:white;padding:11px 6px;font:inherit;color:inherit;border-radius:8px}fieldset{min-width:0;border:1px solid #d1d8c8;border-radius:12px}legend{font-weight:bold}output{display:block;white-space:pre-line}.cropbox{border-top:3px solid #8a9d68;padding:10px 0}.cropbox a{display:inline-block;padding:10px 0}.weatherbar{display:inline-block;height:9px;background:#407880;border-radius:8px;margin-right:6px}#history article{border-bottom:1px solid #d8ddce;padding:12px 0;white-space:pre-line}#history button{display:block;margin-top:8px}.muted{font-size:14px}button{touch-action:manipulation}@media print{details>*{display:block}.scroll{overflow:visible}.pair{display:block}input,select{border:0}#picker,#history{display:none}}</style></head><body><header><a href="index.html">Arrels de Secà</a><a href="planificador.html">Planificar visita</a><a href="biblioteca.html">Biblioteca</a></header><main>
+
+<section class="hero"><span class="tag">Agricultura regenerativa · Secà mediterrani</span><h1>Sòl i aigua</h1><p>Ha plogut prou perquè la terra conservi humitat? Consulta la pluja del municipi i comprova què passa sota la coberta de la teva finca.</p></section>
+<nav><a href="#temps">Pluja i ET₀</a><a href="#decisio">Què faig avui?</a><a href="#especies">Cobertes</a><a href="#laboratori">Analítiques</a><a href="#assaig">Prova de camp</a></nav>
+<section id="temps" class="sheet"><span class="tag">01 · Meteorologia agrícola</span><h2>De la pluja a la reserva del sòl</h2>
+<div id="picker"></div><div id="weather" role="status">Carregant dades…</div>
+<button id="retry">Actualitza la previsió</button>
+<details><summary>Com s’interpreten els mil·límetres?</summary><p>Un mil·límetre de precipitació equival a un litre per metre quadrat. Una part pot escolar-se pendent avall o passar per sota de les arrels. Compara una zona alta i una de baixa a la mateixa profunditat.</p><p>L’ET₀ és l’evapotranspiració d’una superfície de referència d’herba amb aigua suficient. Indica la demanda de l’atmosfera. La diferència entre pluja i ET₀ no mesura la reserva de la finca ni indica una dosi de reg.</p></details>
+<p class="quiet">Dades modelitzades per <a href="https://open-meteo.com/">Open-Meteo</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. S’envien les coordenades del municipi. Els totals es calculen aquí. Contrasta’ls amb el pluviòmetre i els <a href="https://www.meteo.cat/">avisos de Meteocat</a>.</p></section>
+<section class="sheet" id="decisio"><span class="tag">02 · Visita de camp</span><h2>Conservar, segar o esperar?</h2>
+<p>Compara dos punts amb el mateix tipus de terra. Mira sota les restes vegetals i comprova si el sòl continua humit uns centímetres més avall. La superfície pot enganyar.</p>
+<div class="pair"><div><label for="crop">Zona</label><select id="crop"><option>Olivar</option><option>Ametllerar</option><option>Vinya</option><option>Camí o marge</option></select>
+<label for="water">Humitat a la zona explorada</label><select id="water"><option>Encara no l’he comprovat</option><option>Terra seca</option><option>Humida, sense entollar</option><option>Saturada o amb bassals</option></select></div>
+<div><label for="cover">Què cobreix el sòl?</label><select id="cover"><option>Terra nua</option><option>Herba baixa</option><option>Herba alta en creixement</option><option>Restes de sega o palla</option></select>
+<label for="runoff">Després de ploure</label><select id="runoff"><option>Sense dades</option><option>No hi veig arrossegaments</option><option>Solcs o sediments</option><option>Esvoranc o marge inestable</option></select></div></div>
+<label><input id="stress" type="checkbox"> El cultiu mostra pansiment o pèrdua de vigor</label>
+<output class="cue" id="plan"></output>
+<p class="quiet">Orientació segons les observacions que introdueixes. La previsió municipal no decideix quan segar. Consulta les restriccions per risc d’incendi abans d’utilitzar maquinària.</p>
+<a href="aigua.html#escorrentia">Camins i erosió</a> · <a href="sol.html#infiltracio">Mesura la infiltració</a> · <a href="aigua.html#captacio">Calcula la captació de la teulada</a></section>
+<section class="sheet" id="especies"><span class="tag">03 · Biblioteca de cobertes</span><h2>Què vols aconseguir?</h2>
+<p>Comença observant què ja hi creix. Si la flora espontània protegeix prou el terreny i pots controlar-la a temps, compara-la amb una franja petita abans de gastar en llavor.</p>
+<label for="goal">Objectiu de la prova</label><select id="goal"><option>Totes les espècies</option><option>Arrels fibroses i mantell persistent</option><option>Potencial de fixació de nitrogen</option><option>Floració per a insectes</option><option>Port baix i possible ressembra</option></select>
+<div id="species" class="pair"></div>
+<details><summary>Quan funciona el corró laminador?</summary><p>El corró doblega i aixafa les tiges per deixar un mantell. Una gramínia encara tendra pot tornar a aixecar-se. Esperar una fase més avançada pot augmentar la competència per aigua. En secà, si la reserva cau, prioritza controlar la coberta abans i revisa el rebrot. Compara les opcions a la <a href="cobertes.html#maneig">guia de maneig</a>.</p></details></section>
+<section class="sheet" id="laboratori"><span class="tag">04 · Lectura de l’informe</span><h2>Què diu l’analítica de terra?</h2>
+<p>Copia només els resultats disponibles i, si l’informe en dona, els límits de referència per al mateix mètode, unitat i cultiu. Deixa en blanc el que desconeguis.</p>
+<div id="lab"></div><output id="reading" class="cue"></output>
+<p>Per comparar dues campanyes repeteix fondària, època, mètode i zona. Separa les mostres de sota la copa i del carrer si tenen manejos diferents. No calculis adobs a partir d’una xifra aïllada.</p>
+<a href="nutricio.html#analitiques">Anàlisi foliar i del sòl</a> · <a href="sol.html#analisi">Com preparar la mostra</a></section>
+<section id="assaig" class="sheet"><span class="tag">05 · Seguiment de la finca</span><h2>Compara dues franges</h2>
+<p>Tria dues franges properes amb pendent, orientació i terra semblants. Mantén el maneig habitual a A i canvia una sola cosa a B, per exemple deixar la sega a la superfície. Evita crear una franja nua per fer la prova.</p>
+<ol><li>Marca deu punts equidistants a cada franja i repeteix les observacions als mateixos punts.</li><li>Compta els punts amb terra protegida per plantes o restes. Cada punt representa un 10 % de la mostra.</li><li>Després d’una pluja, quan l’accés sigui segur, compara humitat a igual profunditat, sediments i rebrot. Repeteix durant la primavera.</li></ol>
+<label for="zone">Referència de la prova</label><input type="text" id="zone" maxlength="100" placeholder="Feixa de dalt · sega alterna">
+<label for="day">Data d’observació</label><input type="date" id="day">
+<div class="pair"><label>A · Punts protegits<input type="number" id="a" min="0" max="10" step="1"></label><label>B · Punts protegits<input type="number" id="b" min="0" max="10" step="1"></label></div>
+<output id="compare" class="cue"></output>
+<label for="notes">Maneig, humitat, erosió i pròxima comprovació</label><textarea rows="4" id="notes" maxlength="3500"></textarea>
+<p class="quiet">L’informe inclou les opcions de camp, la lectura del laboratori i les observacions. Només es desa en aquest navegador si ho demanes. Qualsevol persona amb accés al navegador pot llegir-lo. Descarrega una còpia per conservar-lo.</p>
+<div class="bar"><button class="solid" id="save">Desa la visita</button><button id="download">Descarrega l’informe</button><button id="print">Imprimeix / PDF</button></div><p role="status" id="status"></p><h3>Visites desades</h3><div id="history"></div></section>
+<footer><h3>Fonts i mètodes</h3><a href="https://open-meteo.com/en/docs">Open-Meteo</a> · <a href="https://www.fao.org/4/x0490e/x0490e04.htm">FAO 56 · ET₀</a> · <a href="https://extension.oregonstate.edu/catalog/ec-1478-soil-test-interpretation-guide">Oregon State · Mètodes de laboratori</a> · <a href="https://www.juntadeandalucia.es/agriculturaypesca/ifapa/servifapa/registro-servifapa/26479626-ed74-411b-9ac8-0da05770418c">IFAPA · Cobertes en olivar</a> · <a href="cobertes.html#fonts">Espècies i maneig</a><p><a href="index.html">Torna al tauler</a></p></footer></main>
+<script src="localitzacio.js"></script><script>
+'use strict';
+const $=id=>document.getElementById(id),fmt=n=>n.toLocaleString('ca-ES',{maximumFractionDigits:1}),opt=id=>$(id).selectedIndex;
+function iso(zone){return new Intl.DateTimeFormat('sv-SE',{timeZone:zone,year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date())}
+const fields=['precipitation_sum','et0_fao_evapotranspiration','temperature_2m_min','temperature_2m_max','wind_gusts_10m_max'];
+function parse(payload,today){
+ const d=payload.daily,u=payload.daily_units;
+ if(!Array.isArray(d.time)||d.time.length!==21||fields.some((k,i)=>!Array.isArray(d[k])||d[k].length!==21||u[k]!==['mm','mm','°C','°C','km/h'][i]))throw Error();
+ return d.time.map((day,i)=>{
+ const expected=new Date(Date.parse(today+'T12:00:00Z')+(i-14)*86400000).toISOString().slice(0,10);
+ if(day!==expected)throw Error();
+ const [rain,et,min,max,gust]=fields.map(k=>d[k][i]);
+ if(![rain,et,min,max,gust].every(Number.isFinite)||rain<0||et<0||gust<0||min>max)throw Error();
+ return {day,rain,et,min,max,gust}
+ })
+}
+function stats(rows){
+ const total=(a,k)=>a.reduce((n,r)=>n+r[k],0),past=rows.slice(0,14),future=rows.slice(14);
+ return [['Pluja · 14 dies previs',total(past,'rain')],['ET₀ · 14 dies previs',total(past,'et')],['Pluja · avui i 6 dies',total(future,'rain')],['ET₀ · avui i 6 dies',total(future,'et')]]
+}
+function table(rows){
+ const max=Math.max(1,...rows.map(r=>r.rain));
+ return '<div class="scroll"><table><thead><tr><th>Dia</th><th>Pluja mm</th><th>ET₀ mm</th><th>Mín. °C</th><th>Màx. °C</th><th>Ratxa km/h</th></tr></thead><tbody>'+rows.map((r,i)=>'<tr class="'+(i===14?'today':'')+'"><td>'+r.day.slice(5).split('-').reverse().join('/')+(i===14?' · avui':'')+'</td><td><span class="weatherbar" style="width:'+Math.round(r.rain/max*65)+'px"></span>'+fmt(r.rain)+'</td>'+[r.et,r.min,r.max,r.gust].map(x=>'<td>'+fmt(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+}
+let generation=0,controller,weatherText='';
+async function weather(z){
+ const id=++generation;controller?.abort();const ac=controller=new AbortController(),timer=setTimeout(()=>ac.abort(),12000);
+ weatherText='';$('weather').textContent='Consultant el model…';
+ try{
+ const query=new URLSearchParams({latitude:z.latitud,longitude:z.longitud,timezone:z.timezone,past_days:14,forecast_days:7,daily:fields.join(','),wind_speed_unit:'kmh',precipitation_unit:'mm',temperature_unit:'celsius'});
+ const res=await fetch('https://api.open-meteo.com/v1/forecast?'+query,{signal:ac.signal,credentials:'omit',referrerPolicy:'no-referrer',cache:'no-store'});
+ if(!res.ok)throw Error();
+ const today=iso(z.timezone),rows=parse(await res.json(),today);if(id!==generation)return;
+ const totals=stats(rows),delta=totals[0][1]-totals[1][1];
+ weatherText='Open-Meteo · '+z.nom+' · consulta '+today+'\n'+totals.map(([t,v])=>t+' · '+fmt(v)+' mm').join('\n');
+ $('weather').innerHTML='<p class="quiet">Consulta del '+today+' · hora local del municipi</p><div class="stats">'+totals.map(([t,v])=>'<div class="stat">'+t+'<strong>'+fmt(v)+' mm</strong></div>').join('')+'</div><p class="cue">Pluja menys ET₀ dels 14 dies previs · <b>'+fmt(delta)+' mm</b>. Compara aquest indicador atmosfèric amb la humitat real sota la coberta.</p><details><summary>Consulta els 21 dies · pluja, ET₀, temperatura i vent</summary>'+table(rows)+'</details>'
+ }catch{if(id===generation)$('weather').textContent='No hi ha una sèrie completa i validada per a aquesta zona. Consulta Meteocat o torna-ho a provar. La resta d’eines continua disponible.'}finally{clearTimeout(timer)}
+}
+function plan(c,w,h,r,stress){
+ if(r===3)return 'Atura la visita en aquest tram. Mantén persones i vehicles lluny del marge i demana una inspecció tècnica abans de fer-hi obres o desviar aigua.';
+ const out=[];
+ if(r===2)out.push('Des d’un punt segur, localitza l’inici dels solcs i on es diposita la terra. Fotografia els dos extrems. Evita concentrar el cabal cap a altres finques o talussos.');
+ if(w===3)out.push('Espera que el terreny recuperi consistència. El pas de rodes pot deixar roderes i compactar el sòl saturat.');
+ else if(w===0)out.push('Abans de decidir, comprova la humitat a dos punts de la mateixa franja i repeteix-ho fora de la coberta.');
+ else if(c===3)out.push('Conserva la vegetació baixa que estabilitza les vores sense tapar el drenatge. Revisa si les roderes canalitzen l’aigua. Evita obrir rases improvisades.');
+ else if(h===0)out.push('Identifica les zones de terra fina exposada. Prova una franja amb restes sanes, lluny del tronc, i comprova si el vent o la pluja les desplacen.');
+ else if(h===3)out.push('Comprova si el mantell encara protegeix la superfície. Evita acumular restes contra la base de les plantes i valora el risc d’incendi.');
+ else if(stress||w===1)out.push('Prioritza reduir la competència per aigua. Valora controlar la coberta viva en una franja i conservar les restes a superfície. Revisa el rebrot i la resposta del cultiu abans d’ampliar.');
+ else out.push(h===2?'Compara una franja segada i una de referència. Vigila l’assecament del perfil i el rebrot. No esperis la maduresa si el cultiu perd vigor.':'Conserva provisionalment la protecció i revisa la humitat quan augmenti el creixement de primavera.');
+ if(stress&&c!==3)out.push('El pansiment pot tenir diverses causes. Ajornar noves sembres és prudent mentre compares arrels, drenatge i sanitat amb un peu sa.');
+ out.push(['Olivera · compara el creixement dels brots de l’any en dos arbres semblants.','Ametller · registra la fase de floració o quallat i la caiguda prematura de fulles.','Vinya · compara el vigor dels pàmpols i l’estat dels raïms en ceps de la mateixa varietat.','Camí · torna-hi després de la pròxima pluja quan sigui segur i repeteix les fotos des del mateix lloc.'][c]);
+ return out.join('\n\n')
+}
+const names=['Ordi','Civada','Triticale','Sègol','Veça comuna','Veça vellosa','Trèvol subterrani','Mostassa blanca','Facèlia'];
+const speciesInfo=['Palla persistent. Vigila el consum quan s’allarga la tija i el rebrot després de la sega.','Arrels fibroses i biomassa. Comprova la tolerància al fred de la varietat.','Residu fibrós i creixement abundant. Revisa la competència amb el cultiu abans de la maduresa.','Coberta vigorosa. Pot resultar excessiva en terrenys prims i secs.','Pot fixar nitrogen amb bacteris compatibles. Vigila que no s’enfili pel cultiu.','Pot rebrotar després d’una sega primerenca. Controla l’expansió i la producció de llavor.','Port baix i possible ressembra. Comprova l’adaptació a la calç i si hi ha prou aigua per arribar a llavor.','Floració atractiva i creixement ràpid. Comprova el fred i evita la ressembra indesitjada.','Interès per als pol·linitzadors. En secà pot caldre acabar la coberta abans que floreixi.'];
+function species(g){return names.map((x,i)=>!g||[1,1,1,1,2,2,2,3,3][i]===g||g===4&&i===6?'<article class="cropbox"><h3>'+x+'</h3><p>'+speciesInfo[i]+'</p><a href="cobertes.html#planta'+i+'">Fotografia i fitxa de '+x+' →</a></article>':'').join('')}
+const tests=[
+ ['pH en aigua',14,'Si l’informe indica un pH alt, consulta la calç activa i la disponibilitat de ferro abans d’atribuir-hi una clorosi. El pH en KCl no és intercanviable.'],
+ ['Matèria orgànica (%)',100,'Compara el mateix mètode i profunditat al llarg dels anys. No hi copiïs el percentatge de carboni orgànic.'],
+ ['Conductivitat de l’extracte de saturació (dS/m)',null,'Si el laboratori indica salinitat, revisa drenatge i tolerància del cultiu. Una lectura 1:5 requereix una interpretació diferent.'],
+ ['Fòsfor Olsen (mg P/kg)',null,'És una estimació del fòsfor disponible amb aquest extractant. No introdueixis P₂O₅ ni valors obtinguts amb un altre mètode.'],
+ ['Potassi intercanviable (mg K/kg)',null,'Comprova el mètode d’extracció, la textura i les dades foliars abans de valorar una aportació.']
+];
+function assess(i,x,lo,hi){
+ if([x,lo,hi].every(n=>n===null))return '';
+ const [name,max,tip]=tests[i];
+ if(x===null||[x,lo,hi].some(n=>n!==null&&(!Number.isFinite(n)||n<0||max!==null&&n>max))||lo!==null&&hi!==null&&lo>hi)throw Error('Revisa el resultat i els límits de '+name+'.');
+ const result=lo!==null&&x<lo?'per sota del mínim indicat':hi!==null&&x>hi?'per sobre del màxim indicat':lo!==null&&hi!==null?'dins l’interval indicat':lo!==null||hi!==null?'compleix el límit introduït, falta l’altre extrem':'sense referència del laboratori';
+ return name+' · '+x+' · '+result+' (mín. '+(lo??'—')+', màx. '+(hi??'—')+'). '+tip
+}
+function comparison(a,b){
+ if(a===null&&b===null)return '';
+ if(![a,b].every(v=>Number.isInteger(v)&&v>=0&&v<=10))throw Error('Introdueix dos recomptes enters, de 0 a 10.');
+ return 'Franja A · '+a*10+' % protegit. Franja B · '+b*10+' % protegit. Diferència B − A · '+(b-a)*10+' punts percentuals. Una sola observació no demostra una millora de la infiltració ni del rendiment.'
+}
+function num(el){return el.validity.badInput?NaN:el.value===''?null:el.valueAsNumber}
+function refresh(){
+ $('plan').textContent=plan(opt('crop'),opt('water'),opt('cover'),opt('runoff'),$('stress').checked);
+ $('species').innerHTML=species(opt('goal'));
+ let ok=true;
+ try{$('reading').textContent=tests.map((t,i)=>assess(i,...[0,1,2].map(j=>num($('n'+i+j))))).filter(Boolean).join('\n\n')||'Afegeix un resultat per veure les comprovacions.'}catch(e){ok=false;$('reading').textContent=e.message}
+ try{$('compare').textContent=comparison(num($('a')),num($('b')))||'Introdueix els dos recomptes per comparar les franges.'}catch(e){ok=false;$('compare').textContent=e.message}
+ return ok
+}
+function report(){
+ if(!refresh()||!$('day').value){$('status').textContent='Revisa la data, els valors de laboratori i els recomptes.';return ''}
+ const lines=['ARRELS DE SECÀ · '+$('day').value+' · '+$('zone').value.trim(),...['crop','water','cover','runoff'].map(id=>$(id).value),'Pèrdua de vigor · '+($('stress').checked?'marcada':'sense marcar'),$('plan').textContent];
+ if($('reading').textContent.indexOf('Afegeix')!==0)lines.push($('reading').textContent);
+ if($('a').value)lines.push($('compare').textContent);
+ lines.push($('notes').value.trim());
+ if(weatherText)lines.push('Context meteorològic de la consulta actual',weatherText,'ET₀ de referència. No equival al consum del cultiu.');
+ return lines.join('\n\n')
+}
+const prefix='arrels-sol-aigua-v1-';
+function download(text){
+ const a=document.createElement('a');a.download='arrels-sol-aigua-'+iso('Europe/Madrid')+'.txt';
+ a.href=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'}));document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+function historyList(){
+ const box=$('history');box.replaceChildren();
+ try{
+ const keys=Object.keys(localStorage).filter(k=>k.startsWith(prefix)).sort().reverse();
+ if(!keys.length)box.textContent='Encara no hi ha visites en aquest navegador.';
+ for(const key of keys){
+ const raw=localStorage.getItem(key);if(!raw)continue;
+ const row=document.createElement('article'),details=document.createElement('details'),head=document.createElement('summary'),p=document.createElement('p'),del=document.createElement('button'),dl=document.createElement('button');
+ head.textContent=raw.split('\n')[0];p.textContent=raw;del.textContent='Esborra aquesta visita';dl.textContent='Descarrega una còpia';
+ del.onclick=()=>{if(confirm('Vols esborrar aquesta visita del navegador?')){try{localStorage.removeItem(key);historyList()}catch{$('status').textContent='No s’ha pogut esborrar.'}}};dl.onclick=()=>download(raw);
+ details.append(head,p,dl,del);row.append(details);box.append(row)
+ }
+ }catch{box.textContent='No es pot accedir a les visites locals. Pots descarregar l’informe.'}
+}
+$('lab').innerHTML=tests.map(([name,max],i)=>'<fieldset><legend>'+name+'</legend><div class="stats">'+['Resultat','Mínim de referència','Màxim de referència'].map((t,j)=>'<label>'+t+'<input type="number" step="any" min="0" '+(max?'max="'+max+'"':'')+' id="n'+i+j+'"></label>').join('')+'</div></fieldset>').join('');
+$('day').value=iso('Europe/Madrid');
+for(const id of ['decisio','especies','laboratori','assaig'])$(id).addEventListener('input',()=>{$('status').textContent='';refresh()});
+$('download').onclick=()=>{const text=report();if(text)download(text)};
+$('save').onclick=()=>{const text=report();if(!text)return;
+ try{localStorage.setItem(prefix+$('day').value+'-'+Date.now(),text);historyList();$('status').textContent='Visita desada en aquest navegador.'}catch{$('status').textContent='No s’ha pogut desar. Descarrega l’informe.'}};
+$('print').onclick=()=>{if(report())window.print()};
+refresh();historyList();
+if(window.ArrelLocation){ArrelLocation.mount('picker',weather);$('retry').onclick=()=>weather(ArrelLocation.get())}
+else{$('weather').textContent='No s’ha pogut carregar la ubicació. Recarrega la pàgina.';$('retry').hidden=true}
+</script></body></html>
