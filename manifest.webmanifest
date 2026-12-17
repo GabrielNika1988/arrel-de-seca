@@ -1,0 +1,39 @@
+{
+  "name": "Arrels de Secà",
+  "short_name": "Arrels",
+  "lang": "ca",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#203f34",
+  "background_color": "#f7f5ec",
+  "icons": [
+    {
+      "src": "app192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "app512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Escola de camp",
+      "url": "./escola.html"
+    },
+    {
+      "name": "Planifica la visita",
+      "url": "./planificador.html"
+    },
+    {
+      "name": "Sòl i aigua",
+      "url": "./sol-aigua.html"
+    }
+  ]
+}
