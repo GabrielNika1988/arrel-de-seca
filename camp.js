@@ -4,7 +4,7 @@ const $=id=>document.getElementById(id),key='arrels-favorits-v1';
 const fold=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/·/g,'');
 const index=catalog.map(([path,title,terms])=>({path,title,label:fold(title),terms:fold(terms+' '+path.replace('.html',' '))}));
 function search(q){
- const tokens=[...new Set(fold(q).match(/[a-z0-9]{2,}/g)||[])].filter(w=>!['de','del','la','el','els','les','per','una','un','com','amb','que','al'].includes(w));
+ const tokens=[...new Set(fold(q).match(/[a-z0-9]{2,}/g)||[])].filter(w=>!['en','de','del','la','el','els','les','per','una','un','com','amb','que','al'].includes(w));
  if(!tokens.length)return [];
  return index.map(x=>({x,n:tokens.reduce((n,t)=>n+(x.label.includes(t)?6:x.terms.includes(t)?2:0),0),all:tokens.every(t=>x.label.includes(t)||x.terms.includes(t))})).filter(r=>r.n).sort((a,b)=>Number(b.all)-Number(a.all)||b.n-a.n||a.x.title.length-b.x.title.length).map(r=>r.x)
 }
